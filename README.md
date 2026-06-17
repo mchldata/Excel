@@ -1,73 +1,56 @@
-# Excel Bootcamp Project 
+# Excel Portfolio
 
-## Overview
-This project showcases practical Excel skills developed during a Data Technician bootcamp. The work focuses on analysing retail sales and bike sales datasets to extract insights, perform calculations, and present findings using a variety of Excel tools and features.
+This repository showcases Excel projects completed during a Data Technician bootcamp. The work focuses on analysing retail and bike sales data using core Excel tools, functions, and visualisation techniques.
 
-## Objectives
-- Analyse structured datasets (retail and bike sales data)
-- Apply core Excel formulas and functions
-- Create data summaries and visualisations
-- Develop data exploration and reporting skills
+---
 
-## Skills Demonstrated
+## Skills Covered
 
-### Formulas & Functions
-- **Basic calculations**: `SUM`, `AVERAGE`
-- **Conditional functions**: `SUMIF`, `AVERAGEIF`
-- **Date functions**: `DATE`, `MONTH`, `YEAR`
-- **Lookup and reference**: `VLOOKUP`
-- **Dynamic arrays**: `UNIQUE`
-- **Logical functions**: `SWITCH` for categorising sales performance
+- **Formulas & Functions**
+  - SUM, SUMIF
+  - AVERAGE, AVERAGEIF
+  - DATE, MONTH, YEAR
+  - UNIQUE
+  - VLOOKUP
+  - SWITCH
 
-### Data Manipulation
-- Filtering datasets to identify key trends
-- Sorting data (e.g. by age, transaction ID, or sales metrics)
-- Cleaning and organising raw datasets for analysis
+- **Data Handling**
+  - Filtering datasets to extract insights
+  - Sorting data to identify trends and patterns
 
-### Pivot Tables
-- Creating PivotTables to summarise data by categories such as:
-  - Country
-  - Product
-  - Age group
-  - Gender
-- Extracting insights from aggregated data
-- Comparing performance across different dimensions
+- **Data Analysis**
+  - Creating and modifying PivotTables
+  - Summarising data by categories such as country, product, and customer demographics
 
-### Data Visualisation
-- Building charts to present sales insights
-- Visualising trends in bike sales and retail performance
-- Using charts to support data-driven conclusions
+- **Data Visualisation**
+  - Building charts to represent sales trends and comparisons
+  - Working with dashboards for clearer insight communication
 
-## Projects
+---
 
-### Retail Sales Analysis
-- Calculated total and average commission using formulas
-- Applied filtering and sorting techniques
-- Explored dataset patterns interactively
+## Projects Screenshots
 
-### Bike Sales Analysis
-- Created PivotTables to analyse customer demographics and sales performance
-- Identified top-performing countries and customer segments
-- Generated charts to visualise trends and insights
+### 1.
 
-### Sales Categorisation
-- Used the `SWITCH` function to classify sales volume into:
-  - High
-  - Medium
-  - Low
-- Combined categorisation with PivotTables for deeper analysis
+<img width="921" height="639" alt="image" src="https://github.com/user-attachments/assets/d9d6588e-022f-4a1c-85b9-79a776a4808e" />
 
-## Key Insights
-- Adult customers represented the largest and most valuable segment in bike sales data
-- Sales performance varied significantly across countries and demographics
-- Data categorisation improved clarity when analysing product performance
+---
 
-## Tools Used
-- Microsoft Excel
-  - Formulas and functions
-  - PivotTables
-  - Charts
-  - Data filtering and sorting
+### 2. 
 
-## Outcome
-This project strengthened core data analysis skills in Excel, including data cleaning, transformation, aggregation, and visualisation. It demonstrates the ability to work with real-world datasets and extract meaningful business insights.
+<img width="1342" height="631" alt="image" src="https://github.com/user-attachments/assets/102004c2-f4f1-45b0-bd3a-02b89d7bd6b8" />
+
+
+---
+
+### 3. 
+
+<img width="1342" height="631" alt="image" src="https://github.com/user-attachments/assets/9f0f0522-6320-400c-bc08-c8251542b062" />
+
+
+
+---
+
+## Purpose
+
+The purpose of this portfolio is to demonstrate practical Excel skills applied to real-world datasets. These projects highlight the ability to clean, analyse, and visualise data to generate meaningful insights that support decision-making.
